@@ -1,5 +1,4 @@
-# BcoreConstsクラス
-
+# BcoreConsts
 bCoreを利用するための定数を定義したクラスです。bcore_libを利用するアプリケーションからは主に次の4つの定数が使われます。
 
 1. ``BcoreConsts.MOTOR_STOP_VALUE``
