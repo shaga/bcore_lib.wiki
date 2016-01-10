@@ -18,8 +18,7 @@ dependencies {
 
 ## クラスについて
 
-* BcoreUuid
-* [BcoreConsts](BcoreConstsクラス)
+* [BcoreConsts](BcoreConsts)
 * BcoreValueUtil
 * BcoreScanner
 * BcoreScannerListener
