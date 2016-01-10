@@ -1,4 +1,4 @@
-# BcoreScanner & BcoreScannerListener
+# BcoreScannerとBcoreScannerListener
 
 アドバタイジング中のbCoreをスキャンのために利用するクラス/インターフェースです。
 
