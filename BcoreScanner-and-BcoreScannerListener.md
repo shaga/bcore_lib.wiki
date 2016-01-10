@@ -10,7 +10,7 @@
 
 ## イベント
 
-``BcoreScannerListener`` は2つのイベントをメソッドを定義します。
+``BcoreScannerListener`` は2つのメソッドを定義します。
 
 1. ``BcoreScannerListener.onFoundBcore(String name, String addr)``
 
