@@ -22,8 +22,7 @@ dependencies {
 
 * [BcoreConsts](BcoreConsts)
 * [BcoreValueUtil](BcoreValueUtil)
-* [BcoreScanner](BcoreScanner)
-* [BcoreScannerListener](BcoreScannerListener)
+* [BcoreScanner and BcoreScannerListener](BcoreScanner-and-BcoreScannerListener)
 * [BcoreInfoReceiver](BcoreInfoReceiver)
 * [BcoreInfoUpdateListener](BcoreInfoUpdateListener)
 * [BcoreControlService](BcoreControlService)
