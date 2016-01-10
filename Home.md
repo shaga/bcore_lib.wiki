@@ -18,10 +18,12 @@ dependencies {
 
 ## クラスについて
 
+アプリケーションから利用する際に、主に以下のクラスを利用することになると思います。
+
 * [BcoreConsts](BcoreConsts)
-* BcoreValueUtil
-* BcoreScanner
-* BcoreScannerListener
-* BcoreInfoReceiver
-* BcoreInfoUpdateListener
-* BcoreControlService
+* [BcoreValueUtil](BcoreValueUtil)
+* [BcoreScanner](BcoreScanner)
+* [BcoreScannerListener](BcoreScannerListener)
+* [BcoreInfoReceiver](BcoreInfoReceiver)
+* [BcoreInfoUpdateListener](BcoreInfoUpdateListener)
+* [BcoreControlService](BcoreControlService)
