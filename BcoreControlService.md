@@ -15,7 +15,7 @@ bCoreとの接続管理、キャラクタリスティックの読み書きをす
 
 ### アプリケーションからサービスをバインドする
 
-``BcoreControlService`` は ｀｀Context.bindService`` を使い、バインドして利用してください。 ``Context.bindService`` に渡す ``ServiceConnection.onServiceConnected`` の ``IBinder service`` 引数は ``BcoreControlService.LocalBinder`` クラスで、
+``BcoreControlService`` は ``Context.bindService`` を使い、バインドして利用してください。 ``Context.bindService`` に渡す ``ServiceConnection.onServiceConnected`` の ``IBinder service`` 引数は ``BcoreControlService.LocalBinder`` クラスで、
 ``BcoreControlService.LocalBinder.getService()`` で ``BcoreContorlService`` のオブジェクトを取得できます。
 
 ### bCoreに接続する
